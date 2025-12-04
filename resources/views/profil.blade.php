@@ -1,0 +1,1 @@
+<h1>Halaman {{$nama}} dari Blade </h1>
